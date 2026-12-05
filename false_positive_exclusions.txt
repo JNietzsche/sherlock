@@ -1,4 +1,3 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
@@ -10,7 +9,6 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-Gravatar
 Hashnode
 Hubski
 Instapaper
@@ -18,7 +16,6 @@ Linktree
 ObservableHQ
 Odysee
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -27,8 +24,8 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
