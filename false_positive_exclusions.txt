@@ -13,6 +13,7 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Kongregate
 Linktree
 Memrise
 ObservableHQ
