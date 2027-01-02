@@ -1,31 +1,27 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
 BabyRu
+BoardGameGeek
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 DMOJ
-DeviantArt
 Discord.bio
-F3.cool
 GaiaOnline
 GeeksforGeeks
 Hashnode
+Houzz
 Hubski
 Instapaper
 Kongregate
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pornhub
 Rarible
 Realmeye
 Reddit
@@ -49,5 +45,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
